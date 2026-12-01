@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+
+## [4.0.16] - 2026-12-01
+
 ### Changed
 
 * Updated dependencies. ([#535](https://github.com/heroku/heroku-jvm-application-deployer/pull/535))
@@ -303,7 +306,8 @@ properties](https://docs.oracle.com/javase/8/docs/technotes/guides/net/proxies.h
 
 *  Improved detection of Heroku API key. Now uses .netrc first.
 
-[unreleased]: https://github.com/heroku/heroku-jvm-application-deployer/compare/v4.0.15...HEAD
+[unreleased]: https://github.com/heroku/heroku-jvm-application-deployer/compare/v4.0.16...HEAD
+[4.0.16]: https://github.com/heroku/heroku-jvm-application-deployer/compare/v4.0.15...v4.0.16
 [4.0.15]: https://github.com/heroku/heroku-jvm-application-deployer/compare/v4.0.14...v4.0.15
 [4.0.14]: https://github.com/heroku/heroku-jvm-application-deployer/compare/v4.0.13...v4.0.14
 [4.0.13]: https://github.com/heroku/heroku-jvm-application-deployer/compare/v4.0.12...v4.0.13

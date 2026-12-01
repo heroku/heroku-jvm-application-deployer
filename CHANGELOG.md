@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+* Updated dependencies. ([#535](https://github.com/heroku/heroku-jvm-application-deployer/pull/535))
 
 ## [4.0.15] - 2026-11-10
 

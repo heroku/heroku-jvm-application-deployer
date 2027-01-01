@@ -144,9 +144,9 @@ checksum = "65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a"
 
 [[package]]
 name = "libherokubuildpack"
-version = "0.32.2"
+version = "0.33.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ed4759ca3fe2189da36709f63724c2075f467e091ae5bf8c279934c8ecb79654"
+checksum = "23d04d63485285ae53189a99bb4ddd757e960a7c8da8c150b899d829c7c6ed63"
 dependencies = [
  "crossbeam-utils",
 ]
